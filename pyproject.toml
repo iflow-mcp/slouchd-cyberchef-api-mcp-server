@@ -1,5 +1,5 @@
 [project]
-name = "cyberchef-api-mcp-server"
+name = "iflow-mcp_slouchd-cyberchef-api-mcp-server"
 version = "0.1.0"
 description = "MCP server that has the ability to interact with the CyberChef server RESTful API"
 readme = "README.md"
